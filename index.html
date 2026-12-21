@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portafolio profesional de Anthoni — Analista Programador Web y estudiante de 8vo ciclo de Ingeniería de Sistemas en Ica. Especialista en SQL Server, Visual Studio, HTML5, CSS3, Bootstrap 5 y JavaScript." />
+  <title>Anthoni | Analista Programador Web — Ica</title>
+
+  <!-- Google Fonts: Plus Jakarta Sans, Inter & Pacifico (for subtle signature logo) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Pacifico&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+  <!-- Prevent theme flash on load -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('portfolio-theme');
+        if (saved === 'dark' || saved === 'light') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) { }
+    })();
+  </script>
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="css/styles.css?v=15" />
+</head>
+
+<body>
+
+  <!-- Ambient Background Glows -->
+  <div class="ambient-glow ambient-glow-1" aria-hidden="true"></div>
+  <div class="ambient-glow ambient-glow-2" aria-hidden="true"></div>
+
+  <!-- ================= RIGHT-SIDE SECTION DOT NAVIGATION ================= -->
+  <nav class="section-dots-nav" id="sectionDotsNav" aria-label="Navegación por secciones">
+    <a href="#inicio" class="section-dot active" data-section="inicio" aria-label="Ir a Inicio" aria-current="true">
+      <span class="dot-tooltip">Inicio</span>
+      <span class="dot-circle"></span>
+    </a>
+    <a href="#sobre-mi" class="section-dot" data-section="sobre-mi" aria-label="Ir a Sobre Mí">
+      <span class="dot-tooltip">Sobre Mí</span>
+      <span class="dot-circle"></span>
+    </a>
+    <a href="#habilidades" class="section-dot" data-section="habilidades" aria-label="Ir a Habilidades">
+      <span class="dot-tooltip">Habilidades</span>
+      <span class="dot-circle"></span>
+    </a>
+    <a href="#proyectos" class="section-dot" data-section="proyectos" aria-label="Ir a Proyectos">
+      <span class="dot-tooltip">Proyectos</span>
+      <span class="dot-circle"></span>
+    </a>
+    <a href="#contacto" class="section-dot" data-section="contacto" aria-label="Ir a Contacto">
+      <span class="dot-tooltip">Contacto</span>
+      <span class="dot-circle"></span>
+    </a>
+  </nav>
+
+  <!-- ================= FLOATING DARK/LIGHT THEME TOGGLE ================= -->
+  <button type="button" class="theme-fab-btn" data-theme-toggle aria-label="Cambiar modo oscuro o claro"
+    title="Cambiar tema (Oscuro / Claro)">
+    <i class="bi bi-moon-stars-fill theme-icon-dark" aria-hidden="true"></i>
+    <i class="bi bi-sun-fill theme-icon-light" aria-hidden="true"></i>
+  </button>
+
+  <!-- ================= NAVBAR ================= -->
+  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top custom-navbar" aria-label="Navegación principal">
+    <div class="container">
+      <a class="navbar-brand brand-signature" href="#inicio">anthoni.dev</a>
+
+      <div class="d-flex align-items-center gap-2 order-lg-3 ms-auto ms-lg-3">
+        <button type="button" class="theme-nav-btn" data-theme-toggle aria-label="Cambiar modo oscuro o claro"
+          title="Cambiar tema (Oscuro / Claro)">
+          <i class="bi bi-moon-stars-fill theme-icon-dark" aria-hidden="true"></i>
+          <i class="bi bi-sun-fill theme-icon-light" aria-hidden="true"></i>
+        </button>
+
+        <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse"
+          data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false"
+          aria-label="Abrir menú de navegación">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+
+      <div class="collapse navbar-collapse justify-content-end order-lg-2" id="navbarContent">
+        <ul class="navbar-nav align-items-lg-center gap-lg-2 mt-3 mt-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre Mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+  <header id="inicio" class="hero-section d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center gy-4">
+        <!-- Left Column: Minimalist Bold Greeting + CTA + Socials -->
+        <div class="col-lg-6 order-2 order-lg-1 text-center text-lg-start">
+          <h1 class="hero-marlon-title hero-animate">
+            <span class="hero-greeting-line">Hola,</span>
+            <span class="hero-name-line">Soy <span class="text-gradient">Anthoni</span></span>
+            <span class="hero-marlon-role">Analista Programador Web</span>
+            <span class="hero-marlon-degree">Estudiante de Ingeniería de Sistemas</span>
+          </h1>
+
+          <div class="hero-cta-wrap hero-animate">
+            <a href="#contacto" class="btn btn-hero-contact">
+              Contáctame
+            </a>
+          </div>
+
+          <div
+            class="hero-mini-socials d-flex justify-content-center justify-content-lg-start align-items-center gap-4 hero-animate"
+            aria-label="Redes sociales">
+            <a href="https://www.linkedin.com/in/anthoni-v-a68a03285/" target="_blank" rel="noopener noreferrer"
+              aria-label="LinkedIn" title="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+            <a href="https://wa.me/51941074074?text=Hola%20Anthoni%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar%20contigo."
+              target="_blank" rel="noopener noreferrer" aria-label="WhatsApp (+51 941074074)"
+              title="WhatsApp: +51 941 074 074">
+              <i class="bi bi-whatsapp"></i>
+            </a>
+            <a href="#proyectos" aria-label="Ver Proyectos" title="Ver Proyectos">
+              <i class="bi bi-code-slash"></i>
+            </a>
+            <a href="https://github.com/anthonicf" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+              <i class="bi bi-github"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Column: Enlarged Organic Blob Shape with New Rabbid Image -->
+        <div class="col-lg-6 order-1 order-lg-2 text-center hero-animate">
+          <div class="hero-blob-wrap mx-auto ms-lg-auto me-lg-0">
+            <svg class="hero-blob-svg" viewBox="0 0 479 467" xmlns="http://www.w3.org/2000/svg" role="img"
+              aria-label="Rabbid Ingeniero con casco blanco, lentes y laptop en forma de mancha azul">
+              <defs>
+                <linearGradient id="heroBlobGrad" x1="0%" y1="0%" x2="100%" y2="85%">
+                  <stop offset="0%" stop-color="#1360C6" />
+                  <stop offset="55%" stop-color="#2897DF" />
+                  <stop offset="100%" stop-color="#1258BE" />
+                </linearGradient>
+                <mask id="heroBlobMask" mask-type="alpha">
+                  <path
+                    d="M9.19 145.96C34.03 76.58 114.87 50.73 184.11 25.48C248.8 2.99 322.86 -12.95 384.74 14.14C446.21 41.03 475.95 104.51 478.19 180.31C480.9 258.23 466.93 330.38 428.51 380.95C385.74 437.25 328.07 463.8 255.44 466.19C179.42 469.84 111.55 422.14 65.16 361.81C17.48 299.81 -17.16 219.58 9.19 145.96Z"
+                    fill="#ffffff" />
+                </mask>
+              </defs>
+              <g mask="url(#heroBlobMask)">
+                <path
+                  d="M9.19 145.96C34.03 76.58 114.87 50.73 184.11 25.48C248.8 2.99 322.86 -12.95 384.74 14.14C446.21 41.03 475.95 104.51 478.19 180.31C480.9 258.23 466.93 330.38 428.51 380.95C385.74 437.25 328.07 463.8 255.44 466.19C179.42 469.84 111.55 422.14 65.16 361.81C17.48 299.81 -17.16 219.58 9.19 145.96Z"
+                  fill="url(#heroBlobGrad)" />
+                <image href="img/rabbid-hero.webp" x="0" y="-22" width="479" height="639"
+                  preserveAspectRatio="xMidYMin meet" />
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= ABOUT ME SECTION ================= -->
+    <section id="sobre-mi" class="section-padding">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7">
+            <h2 class="section-title mb-4">Sobre Mí</h2>
+            <p class="about-text">
+              Soy Anthoni, estudiante de <strong>8vo ciclo de Ingeniería de Sistemas en la Universidad Tecnologíca del
+                Perú</strong> y
+              desarrollador web apasionado por las ideas prácticas y las soluciones digitales que simplifiquen el
+              trabajo diario.
+            </p>
+            <p class="about-text">
+              Con experiencia creando <strong>proyectos full-stack</strong> y conociendo de primera mano la operación
+              del <strong>sector agroindustrial en Ica</strong>, desarrollo herramientas limpias, ordenadas y
+              escalables, adaptando la tecnología a diferentes necesidades y formatos.
+            </p>
+            <p class="about-text mb-0">
+              Trabajo con confianza tanto de forma independiente como en equipo, siempre abierto al aprendizaje continuo
+              y al crecimiento profesional.
+            </p>
+          </div>
+
+          <div class="col-lg-5 text-center">
+            <!-- Animated Circular Rabbid Engineer Mascot -->
+            <div class="mascot-stage" id="aboutVisualCard">
+              <div class="mascot-speech-bubble mb-3">
+                Stack favorito: Angular · Spring Boot · PostgreSQL
+              </div>
+
+              <div class="rabbid-circle-wrap mx-auto">
+                <div class="rabbid-circle">
+                  <img src="img/rabbid-user.webp" alt="Personaje Rabbid Ingeniero con casco blanco, lentes y laptop"
+                    width="320" height="320" class="rabbid-img" />
+                </div>
+                <span class="floating-badge fb-1" aria-hidden="true">&lt;/&gt;</span>
+                <span class="floating-badge fb-2" aria-hidden="true">SQL</span>
+                <span class="floating-badge fb-3" aria-hidden="true">BS5</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS & TECHNOLOGIES ================= -->
+    <section id="habilidades" class="section-padding">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <!-- Left Column: Heading + Description + Skills/Tools Toggle -->
+          <div class="col-lg-5">
+            <div class="skills-left-content">
+              <div class="skills-heading-wrap mb-4">
+                <h2 class="skills-split-title mb-0">
+                  Explora Mis<br />
+                  Habilidades y<br />
+                  Tecnologías
+                </h2>
+              </div>
+
+              <p class="skills-split-desc mb-4">
+                Estas son las tecnologías y herramientas que utilizo a diario para desarrollar aplicaciones web y
+                gestionar bases de datos. Con enfoque en código limpio, mantenible y arquitecturas escalables.
+              </p>
+
+              <!-- Habilidades / Herramientas Toggle Switch -->
+              <div class="skills-toggle-box" role="tablist" aria-label="Cambiar entre Habilidades y Herramientas">
+                <button type="button" id="tabBtnSkills" class="skills-tab-btn active" data-skills-tab="skills"
+                  role="tab" aria-selected="true" aria-controls="skillsPanelSkills">
+                  Habilidades
+                </button>
+                <button type="button" id="tabBtnTools" class="skills-tab-btn" data-skills-tab="tools" role="tab"
+                  aria-selected="false" aria-controls="skillsPanelTools">
+                  Herramientas
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Tech Stack Icon Grid -->
+          <div class="col-lg-7">
+            <!-- Panel 1: Core Programming, Frameworks & Databases -->
+            <div class="skills-icon-grid" id="skillsPanelSkills" role="tabpanel" aria-labelledby="tabBtnSkills">
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"
+                    alt="HTML5" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">HTML5</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3"
+                    width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">CSS3</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"
+                    alt="JavaScript" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">JavaScript</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"
+                    alt="TypeScript" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">TypeScript</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg"
+                    alt="Bootstrap 5" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">Bootstrap 5</span>
+              </div>
+
+              <div class="skill-tile is-fav" title="Stack Favorito">
+                <div class="skill-tile-icon">
+                  <span class="fav-star" aria-hidden="true">★</span>
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg"
+                    alt="Angular" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">Angular</span>
+              </div>
+
+              <div class="skill-tile is-fav" title="Stack Favorito">
+                <div class="skill-tile-icon">
+                  <span class="fav-star" aria-hidden="true">★</span>
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java"
+                    width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">Java</span>
+              </div>
+
+              <div class="skill-tile is-fav" title="Stack Favorito">
+                <div class="skill-tile-icon">
+                  <span class="fav-star" aria-hidden="true">★</span>
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg"
+                    alt="Spring Boot" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">Spring Boot</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg"
+                    alt="SQL Server" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">SQL Server</span>
+              </div>
+
+              <div class="skill-tile is-fav" title="Stack Favorito">
+                <div class="skill-tile-icon">
+                  <span class="fav-star" aria-hidden="true">★</span>
+                  <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"
+                    alt="PostgreSQL" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">PostgreSQL</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"
+                    alt="MySQL" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">MySQL</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"
+                    alt="Python" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">Python</span>
+              </div>
+            </div>
+
+            <!-- Panel 2: IDEs, DB Clients & Dev Tools -->
+            <div class="skills-icon-grid d-none" id="skillsPanelTools" role="tabpanel" aria-labelledby="tabBtnTools">
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/visualstudio/visualstudio-original.svg"
+                    alt="Visual Studio" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">Visual Studio</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"
+                    alt="VS Code" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">VS Code</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg"
+                    alt="IntelliJ IDEA" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">IntelliJ IDEA</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img
+                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg"
+                    alt="SSMS / SQL Tooling" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">SSMS</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postman/postman-original.svg"
+                    alt="Postman" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">Postman</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git"
+                    width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">Git</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
+                    alt="GitHub" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">GitHub</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/maven/maven-original.svg"
+                    alt="Maven" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">Maven</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/npm/npm-original-wordmark.svg"
+                    alt="NPM" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">NPM</span>
+              </div>
+
+              <div class="skill-tile">
+                <div class="skill-tile-icon">
+                  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"
+                    alt="Docker" width="32" height="32" loading="lazy" />
+                </div>
+                <span class="skill-tile-name">Docker</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= MY PROJECTS SECTION ================= -->
+    <section id="proyectos" class="section-padding">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 class="section-title mb-2">Mis Proyectos</h2>
+        </div>
+
+        <!-- Interactive Filter Tabs -->
+        <div class="project-filters d-flex flex-wrap justify-content-center gap-2 mb-5" role="tablist"
+          aria-label="Filtrar proyectos por categoría">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Todos (6)</button>
+          <button class="filter-btn" data-filter="agro" role="tab" aria-selected="false">Sector Agroindustrial</button>
+          <button class="filter-btn" data-filter="sql" role="tab" aria-selected="false">SQL Server &amp; Datos</button>
+          <button class="filter-btn" data-filter="web" role="tab" aria-selected="false">Web &amp; Bootstrap 5</button>
+        </div>
+
+        <!-- 3x2 Project Cards Grid -->
+        <div class="row g-4">
+
+          <!-- Project 1 -->
+          <div class="col-lg-4 col-md-6 project-item" data-category="agro sql web">
+            <article class="project-card h-100 d-flex flex-column">
+              <div class="project-thumb">
+                <svg viewBox="0 0 400 200" width="400" height="200" class="w-100 h-100" role="img"
+                  aria-label="Vista previa de AgroTrack Ica">
+                  <rect width="400" height="200" fill="#041E42" />
+                  <rect x="0" y="0" width="400" height="32" fill="#00467F" />
+                  <circle cx="18" cy="16" r="4" fill="#92C5DE" />
+                  <circle cx="32" cy="16" r="4" fill="#007EA7" />
+                  <rect x="52" y="11" width="110" height="10" rx="5" fill="#E1EBF2" opacity="0.7" />
+                  <!-- KPI Cards -->
+                  <rect x="20" y="48" width="110" height="52" rx="8" fill="#00467F" opacity="0.75" stroke="#007EA7" />
+                  <rect x="32" y="60" width="48" height="7" rx="3.5" fill="#92C5DE" />
+                  <rect x="32" y="76" width="76" height="12" rx="4" fill="#E1EBF2" />
+                  <rect x="145" y="48" width="110" height="52" rx="8" fill="#00467F" opacity="0.75" stroke="#007EA7" />
+                  <rect x="157" y="60" width="54" height="7" rx="3.5" fill="#92C5DE" />
+                  <rect x="157" y="76" width="68" height="12" rx="4" fill="#E1EBF2" />
+                  <rect x="270" y="48" width="110" height="52" rx="8" fill="#007EA7" opacity="0.45" stroke="#92C5DE" />
+                  <rect x="282" y="60" width="60" height="7" rx="3.5" fill="#E1EBF2" />
+                  <rect x="282" y="76" width="52" height="12" rx="4" fill="#92C5DE" />
+                  <!-- Table mockup -->
+                  <rect x="20" y="114" width="360" height="68" rx="8" fill="#02132B" stroke="#00467F" />
+                  <rect x="34" y="128" width="90" height="8" rx="4" fill="#92C5DE" opacity="0.8" />
+                  <rect x="146" y="128" width="70" height="8" rx="4" fill="#E1EBF2" opacity="0.5" />
+                  <rect x="290" y="125" width="72" height="14" rx="7" fill="#007EA7" />
+                  <rect x="34" y="152" width="110" height="8" rx="4" fill="#E1EBF2" opacity="0.4" />
+                  <rect x="146" y="152" width="84" height="8" rx="4" fill="#E1EBF2" opacity="0.3" />
+                  <rect x="290" y="149" width="72" height="14" rx="7" fill="#00467F" />
+                </svg>
+                <span class="thumb-badge">Agroindustrial</span>
+              </div>
+              <div class="project-body d-flex flex-column flex-grow-1">
+                <h3 class="project-title">AgroTrack Ica — Trazabilidad</h3>
+                <p class="project-desc">
+                  Sistema web para registro de lotes de cosecha, control de calidad en packing y trazabilidad completa
+                  de exportación con reportes en SQL Server.
+                </p>
+                <div class="project-tags">
+                  <span>Visual Studio</span>
+                  <span>SQL Server</span>
+                  <span>Bootstrap 5</span>
+                  <span>JavaScript</span>
+                </div>
+                <div class="project-actions mt-auto">
+                  <button type="button" class="btn btn-details flex-grow-1" data-project-id="agrotrack">Ver
+                    Detalles</button>
+                  <button type="button" class="btn btn-icon-outline" data-project-id="agrotrack"
+                    aria-label="Ver arquitectura SQL de AgroTrack">
+                    <i class="bi bi-database-check"></i>
+                  </button>
+                  <a href="#contacto" class="btn btn-icon-outline" aria-label="Solicitar demo de AgroTrack">
+                    <i class="bi bi-box-arrow-up-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="col-lg-4 col-md-6 project-item" data-category="sql">
+            <article class="project-card h-100 d-flex flex-column">
+              <div class="project-thumb">
+                <svg viewBox="0 0 400 200" width="400" height="200" class="w-100 h-100" role="img"
+                  aria-label="Vista previa de SQLMonitor BI">
+                  <rect width="400" height="200" fill="#041E42" />
+                  <!-- Chart bars -->
+                  <rect x="26" y="30" width="348" height="142" rx="10" fill="#02132B" stroke="#00467F" />
+                  <line x1="48" y1="146" x2="352" y2="146" stroke="#00467F" stroke-width="2" />
+                  <rect x="64" y="102" width="28" height="44" rx="4" fill="#00467F" />
+                  <rect x="112" y="76" width="28" height="70" rx="4" fill="#007EA7" />
+                  <rect x="160" y="90" width="28" height="56" rx="4" fill="#00467F" />
+                  <rect x="208" y="54" width="28" height="92" rx="4" fill="#92C5DE" />
+                  <rect x="256" y="68" width="28" height="78" rx="4" fill="#007EA7" />
+                  <rect x="304" y="46" width="28" height="100" rx="4" fill="#92C5DE" />
+                  <!-- Line overlay -->
+                  <polyline points="78,96 126,70 174,84 222,48 270,62 318,40" fill="none" stroke="#E1EBF2"
+                    stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <circle cx="222" cy="48" r="4.5" fill="#E1EBF2" />
+                  <circle cx="318" cy="40" r="4.5" fill="#E1EBF2" />
+                </svg>
+                <span class="thumb-badge">SQL Tuning</span>
+              </div>
+              <div class="project-body d-flex flex-column flex-grow-1">
+                <h3 class="project-title">SQLMonitor &amp; Reportes BI</h3>
+                <p class="project-desc">
+                  Panel web de indicadores operativos alimentado por vistas indexadas y procedimientos almacenados
+                  optimizados que redujeron tiempos de consulta en 60%.
+                </p>
+                <div class="project-tags">
+                  <span>SQL Server</span>
+                  <span>T-SQL</span>
+                  <span>Arquitectura</span>
+                  <span>HTML5</span>
+                </div>
+                <div class="project-actions mt-auto">
+                  <button type="button" class="btn btn-details flex-grow-1" data-project-id="sqlmonitor">Ver
+                    Detalles</button>
+                  <button type="button" class="btn btn-icon-outline" data-project-id="sqlmonitor"
+                    aria-label="Ver detalles de T-SQL">
+                    <i class="bi bi-database-check"></i>
+                  </button>
+                  <a href="#contacto" class="btn btn-icon-outline" aria-label="Solicitar demo de SQLMonitor">
+                    <i class="bi bi-box-arrow-up-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="col-lg-4 col-md-6 project-item" data-category="agro web">
+            <article class="project-card h-100 d-flex flex-column">
+              <div class="project-thumb">
+                <svg viewBox="0 0 400 200" width="400" height="200" class="w-100 h-100" role="img"
+                  aria-label="Vista previa de Control de Inventarios">
+                  <rect width="400" height="200" fill="#041E42" />
+                  <!-- Sidebar + Content -->
+                  <rect x="18" y="20" width="74" height="160" rx="8" fill="#00467F" opacity="0.8" />
+                  <rect x="30" y="38" width="50" height="8" rx="4" fill="#92C5DE" />
+                  <rect x="30" y="60" width="42" height="6" rx="3" fill="#E1EBF2" opacity="0.5" />
+                  <rect x="30" y="78" width="48" height="6" rx="3" fill="#E1EBF2" opacity="0.5" />
+                  <rect x="30" y="96" width="38" height="6" rx="3" fill="#E1EBF2" opacity="0.5" />
+                  <rect x="106" y="20" width="276" height="160" rx="8" fill="#02132B" stroke="#007EA7" />
+                  <!-- Inventory Progress Bars -->
+                  <rect x="124" y="42" width="120" height="8" rx="4" fill="#E1EBF2" />
+                  <rect x="124" y="64" width="240" height="10" rx="5" fill="#041E42" />
+                  <rect x="124" y="64" width="192" height="10" rx="5" fill="#007EA7" />
+                  <rect x="124" y="92" width="100" height="8" rx="4" fill="#92C5DE" />
+                  <rect x="124" y="112" width="240" height="10" rx="5" fill="#041E42" />
+                  <rect x="124" y="112" width="144" height="10" rx="5" fill="#92C5DE" />
+                  <rect x="124" y="140" width="82" height="22" rx="6" fill="#007EA7" />
+                  <rect x="218" y="140" width="82" height="22" rx="6" fill="#00467F" />
+                </svg>
+                <span class="thumb-badge">Almacén &amp; Kardex</span>
+              </div>
+              <div class="project-body d-flex flex-column flex-grow-1">
+                <h3 class="project-title">Gestión de Inventarios e Insumos</h3>
+                <p class="project-desc">
+                  Aplicación web responsiva para control de almacenes agrícolas, kardex automatizado, alertas de stock
+                  mínimo y auditoría de entregas por fundo.
+                </p>
+                <div class="project-tags">
+                  <span>Bootstrap 5</span>
+                  <span>JavaScript</span>
+                  <span>CSS3</span>
+                  <span>SQL Server</span>
+                </div>
+                <div class="project-actions mt-auto">
+                  <button type="button" class="btn btn-details flex-grow-1" data-project-id="inventario">Ver
+                    Detalles</button>
+                  <button type="button" class="btn btn-icon-outline" data-project-id="inventario"
+                    aria-label="Ver detalles de Inventarios">
+                    <i class="bi bi-database-check"></i>
+                  </button>
+                  <a href="#contacto" class="btn btn-icon-outline" aria-label="Solicitar demo de Inventarios">
+                    <i class="bi bi-box-arrow-up-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 4 -->
+          <div class="col-lg-4 col-md-6 project-item" data-category="agro web">
+            <article class="project-card h-100 d-flex flex-column">
+              <div class="project-thumb">
+                <svg viewBox="0 0 400 200" width="400" height="200" class="w-100 h-100" role="img"
+                  aria-label="Vista previa de Portal de Personal y Turnos">
+                  <rect width="400" height="200" fill="#041E42" />
+                  <rect x="24" y="26" width="352" height="148" rx="10" fill="#02132B" stroke="#00467F" />
+                  <!-- User rows -->
+                  <circle cx="58" cy="64" r="14" fill="#007EA7" />
+                  <rect x="84" y="54" width="124" height="8" rx="4" fill="#E1EBF2" />
+                  <rect x="84" y="68" width="84" height="6" rx="3" fill="#92C5DE" opacity="0.7" />
+                  <rect x="294" y="56" width="62" height="18" rx="9" fill="#007EA7" />
+
+                  <circle cx="58" cy="108" r="14" fill="#00467F" />
+                  <rect x="84" y="98" width="144" height="8" rx="4" fill="#E1EBF2" />
+                  <rect x="84" y="112" width="96" height="6" rx="3" fill="#92C5DE" opacity="0.7" />
+                  <rect x="294" y="100" width="62" height="18" rx="9" fill="#92C5DE" />
+
+                  <circle cx="58" cy="150" r="14" fill="#007EA7" opacity="0.7" />
+                  <rect x="84" y="140" width="110" height="8" rx="4" fill="#E1EBF2" />
+                  <rect x="84" y="154" width="76" height="6" rx="3" fill="#92C5DE" opacity="0.7" />
+                  <rect x="294" y="142" width="62" height="18" rx="9" fill="#00467F" />
+                </svg>
+                <span class="thumb-badge">Operaciones</span>
+              </div>
+              <div class="project-body d-flex flex-column flex-grow-1">
+                <h3 class="project-title">Portal de Personal y Turnos</h3>
+                <p class="project-desc">
+                  Plataforma web para programación de cuadrillas, control de asistencia por turnos y exportación de
+                  reportes de horas laboradas.
+                </p>
+                <div class="project-tags">
+                  <span>Visual Studio</span>
+                  <span>HTML5</span>
+                  <span>Bootstrap 5</span>
+                  <span>SQL Server</span>
+                </div>
+                <div class="project-actions mt-auto">
+                  <button type="button" class="btn btn-details flex-grow-1" data-project-id="turnos">Ver
+                    Detalles</button>
+                  <button type="button" class="btn btn-icon-outline" data-project-id="turnos"
+                    aria-label="Ver detalles de Turnos">
+                    <i class="bi bi-database-check"></i>
+                  </button>
+                  <a href="#contacto" class="btn btn-icon-outline" aria-label="Solicitar demo de Turnos">
+                    <i class="bi bi-box-arrow-up-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 5 -->
+          <div class="col-lg-4 col-md-6 project-item" data-category="sql agro">
+            <article class="project-card h-100 d-flex flex-column">
+              <div class="project-thumb">
+                <svg viewBox="0 0 400 200" width="400" height="200" class="w-100 h-100" role="img"
+                  aria-label="Vista previa de Arquitectura de Datos Logística">
+                  <rect width="400" height="200" fill="#041E42" />
+                  <!-- ER Diagram Nodes -->
+                  <line x1="120" y1="68" x2="210" y2="100" stroke="#92C5DE" stroke-width="2" stroke-dasharray="4 3" />
+                  <line x1="120" y1="138" x2="210" y2="100" stroke="#92C5DE" stroke-width="2" stroke-dasharray="4 3" />
+                  <line x1="280" y1="100" x2="310" y2="100" stroke="#007EA7" stroke-width="2.5" />
+
+                  <rect x="26" y="42" width="98" height="50" rx="8" fill="#00467F" stroke="#92C5DE" />
+                  <rect x="38" y="56" width="60" height="7" rx="3.5" fill="#E1EBF2" />
+                  <rect x="38" y="70" width="74" height="6" rx="3" fill="#92C5DE" />
+
+                  <rect x="26" y="114" width="98" height="50" rx="8" fill="#00467F" stroke="#007EA7" />
+                  <rect x="38" y="128" width="66" height="7" rx="3.5" fill="#E1EBF2" />
+                  <rect x="38" y="142" width="54" height="6" rx="3" fill="#92C5DE" />
+
+                  <rect x="184" y="72" width="102" height="56" rx="8" fill="#007EA7" stroke="#E1EBF2"
+                    stroke-width="1.5" />
+                  <rect x="198" y="88" width="74" height="8" rx="4" fill="#E1EBF2" />
+                  <rect x="198" y="104" width="56" height="6" rx="3" fill="#041E42" />
+
+                  <rect x="310" y="76" width="68" height="48" rx="8" fill="#02132B" stroke="#92C5DE" />
+                  <rect x="322" y="92" width="44" height="7" rx="3.5" fill="#92C5DE" />
+                  <rect x="322" y="106" width="32" height="6" rx="3" fill="#E1EBF2" opacity="0.6" />
+                </svg>
+                <span class="thumb-badge">Arquitectura ER</span>
+              </div>
+              <div class="project-body d-flex flex-column flex-grow-1">
+                <h3 class="project-title">Arquitectura de Datos Logística</h3>
+                <p class="project-desc">
+                  Modelado relacional normalizado (3FN), triggers de integridad y panel web para control de guías de
+                  remisión y despachos refrigerados.
+                </p>
+                <div class="project-tags">
+                  <span>Arquitectura</span>
+                  <span>SQL Server</span>
+                  <span>JavaScript</span>
+                  <span>CSS3</span>
+                </div>
+                <div class="project-actions mt-auto">
+                  <button type="button" class="btn btn-details flex-grow-1" data-project-id="logistica">Ver
+                    Detalles</button>
+                  <button type="button" class="btn btn-icon-outline" data-project-id="logistica"
+                    aria-label="Ver detalles de Logística">
+                    <i class="bi bi-database-check"></i>
+                  </button>
+                  <a href="#contacto" class="btn btn-icon-outline" aria-label="Solicitar demo de Logística">
+                    <i class="bi bi-box-arrow-up-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 6 -->
+          <div class="col-lg-4 col-md-6 project-item" data-category="web sql">
+            <article class="project-card h-100 d-flex flex-column">
+              <div class="project-thumb">
+                <svg viewBox="0 0 400 200" width="400" height="200" class="w-100 h-100" role="img"
+                  aria-label="Vista previa de Mesa de Ayuda TI">
+                  <rect width="400" height="200" fill="#041E42" />
+                  <rect x="24" y="24" width="166" height="152" rx="10" fill="#02132B" stroke="#00467F" />
+                  <rect x="38" y="42" width="90" height="8" rx="4" fill="#92C5DE" />
+                  <rect x="38" y="62" width="138" height="28" rx="6" fill="#00467F" opacity="0.6" />
+                  <rect x="38" y="100" width="138" height="28" rx="6" fill="#007EA7" opacity="0.5" />
+                  <rect x="38" y="138" width="138" height="24" rx="6" fill="#00467F" opacity="0.4" />
+
+                  <rect x="206" y="24" width="170" height="152" rx="10" fill="#02132B" stroke="#007EA7" />
+                  <rect x="222" y="42" width="110" height="8" rx="4" fill="#E1EBF2" />
+                  <rect x="222" y="64" width="138" height="6" rx="3" fill="#92C5DE" opacity="0.6" />
+                  <rect x="222" y="78" width="120" height="6" rx="3" fill="#E1EBF2" opacity="0.4" />
+                  <rect x="222" y="92" width="132" height="6" rx="3" fill="#E1EBF2" opacity="0.4" />
+                  <rect x="222" y="128" width="90" height="28" rx="14" fill="#007EA7" />
+                </svg>
+                <span class="thumb-badge">Soporte TI</span>
+              </div>
+              <div class="project-body d-flex flex-column flex-grow-1">
+                <h3 class="project-title">Mesa de Ayuda &amp; Tickets TI</h3>
+                <p class="project-desc">
+                  Sistema web corporativo para registro de incidencias, asignación por prioridades SLA y seguimiento en
+                  tiempo real con notificaciones dinámicas.
+                </p>
+                <div class="project-tags">
+                  <span>HTML5</span>
+                  <span>CSS3</span>
+                  <span>Bootstrap 5</span>
+                  <span>Visual Studio</span>
+                </div>
+                <div class="project-actions mt-auto">
+                  <button type="button" class="btn btn-details flex-grow-1" data-project-id="helpdesk">Ver
+                    Detalles</button>
+                  <button type="button" class="btn btn-icon-outline" data-project-id="helpdesk"
+                    aria-label="Ver detalles de Mesa de Ayuda">
+                    <i class="bi bi-database-check"></i>
+                  </button>
+                  <a href="#contacto" class="btn btn-icon-outline" aria-label="Solicitar demo de Mesa de Ayuda">
+                    <i class="bi bi-box-arrow-up-right"></i>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT / LET'S WORK TOGETHER ================= -->
+    <section id="contacto" class="section-padding">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="section-title mb-2">Trabajemos Juntos</h2>
+          <p class="section-subtitle mx-auto">
+            ¿Buscas un Analista Programador Web comprometido y listo para sumar? Conversemos.
+          </p>
+        </div>
+
+        <div class="row g-4 align-items-stretch">
+          <!-- Left Card: Contact Form -->
+          <div class="col-lg-6">
+            <div class="contact-card h-100">
+              <div class="d-flex align-items-center justify-content-between mb-4">
+                <h3 class="contact-card-title mb-0">Envíame un mensaje</h3>
+                <img src="img/rabbid-user.webp" alt="" width="48" height="48" class="mini-mascot-avatar rounded-circle"
+                  aria-hidden="true" />
+              </div>
+              <form id="contactForm" action="https://formsubmit.co/anthoni27cf@gmail.com" method="POST" novalidate>
+                <input type="text" name="_honey" id="contactHoney" class="d-none" tabindex="-1" autocomplete="off" />
+                <div class="mb-3">
+                  <label for="contactName" class="form-label">Nombre / Empresa</label>
+                  <input type="text" name="name" class="form-control custom-input" id="contactName"
+                    placeholder="Ej. Equipo de Selección" autocomplete="name" required />
+                </div>
+                <div class="mb-3">
+                  <label for="contactEmail" class="form-label">Correo electrónico</label>
+                  <input type="email" name="email" class="form-control custom-input" id="contactEmail"
+                    placeholder="nombre@empresa.com" autocomplete="email" required />
+                </div>
+                <div class="mb-4">
+                  <label for="contactMessage" class="form-label">Mensaje</label>
+                  <textarea name="message" class="form-control custom-input" id="contactMessage" rows="4"
+                    placeholder="Cuéntame sobre la posición o el proyecto..." required></textarea>
+                </div>
+                <button type="submit" id="contactSubmitBtn" class="btn btn-primary-custom w-100">
+                  <i class="bi bi-send-fill me-2"></i>Enviar Mensaje
+                </button>
+              </form>
+              <div id="formFeedback" class="form-feedback mt-3 d-none" role="status" aria-live="polite"></div>
+            </div>
+          </div>
+
+          <!-- Right Column: Value Proposition + Socials -->
+          <div class="col-lg-6 d-flex flex-column gap-4">
+            <div class="contact-card flex-grow-1">
+              <p class="about-text mb-4">
+                Estoy entusiasmado por integrarme a un equipo tecnológico donde pueda
+                aportar soluciones web efectivas, bases de datos optimizadas y aprendizaje continuo.
+              </p>
+              <ul class="value-list list-unstyled mb-0">
+                <li><i class="bi bi-check2-circle"></i> Desarrollo Web (HTML5, CSS3, Bootstrap 5, JavaScript)</li>
+                <li><i class="bi bi-check2-circle"></i> Gestión y Optimización en Base de datos SQL </li>
+                <li><i class="bi bi-check2-circle"></i> Visual Studio &amp; Arquitectura de Datos</li>
+                <li><i class="bi bi-check2-circle"></i> Disponibilidad Presencial</li>
+              </ul>
+            </div>
+
+            <div class="contact-card">
+              <h3 class="contact-card-title mb-3">Mis Redes y Contacto Directo</h3>
+              <div class="d-flex flex-wrap align-items-center gap-3">
+                <a href="https://www.linkedin.com/in/anthoni-v-a68a03285/" target="_blank" rel="noopener noreferrer"
+                  class="social-icon-btn" aria-label="LinkedIn de Anthoni" title="LinkedIn">
+                  <i class="bi bi-linkedin"></i>
+                </a>
+                <a href="https://github.com/anthonicf" target="_blank" rel="noopener noreferrer" class="social-icon-btn"
+                  aria-label="GitHub de Anthoni" title="GitHub">
+                  <i class="bi bi-github"></i>
+                </a>
+                <button type="button" class="social-icon-btn" id="copyEmailBtn"
+                  aria-label="Copiar correo anthoni27cf@gmail.com" title="Copiar correo: anthoni27cf@gmail.com">
+                  <i class="bi bi-envelope-fill"></i>
+                </button>
+                <a href="https://wa.me/51941074074?text=Hola%20Anthoni%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20conversar%20contigo."
+                  target="_blank" rel="noopener noreferrer" class="social-icon-btn"
+                  aria-label="WhatsApp de Anthoni (+51 941074074)" title="WhatsApp: +51 941 074 074">
+                  <i class="bi bi-whatsapp"></i>
+                </a>
+              </div>
+              <small id="copyStatus" class="text-sky d-block mt-2" aria-live="polite"></small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0 footer-text">
+        © 2026 <strong>Anthoni</strong> · Analista Programador Web · Ingeniería de Sistemas (8vo Ciclo)
+      </p>
+      <a href="#inicio" class="footer-top-link">
+        Volver arriba <i class="bi bi-arrow-up-short"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- ================= PROJECT DETAILS MODAL (Bootstrap 5) ================= -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content custom-modal">
+        <div class="modal-header border-bottom-custom">
+          <div>
+            <span class="modal-category-badge" id="modalCategory">Proyecto</span>
+            <h3 class="modal-title fs-4 mt-1" id="projectModalLabel">Título del Proyecto</h3>
+          </div>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <p id="modalSummary" class="about-text mb-4"></p>
+
+          <div class="row g-3 mb-4">
+            <div class="col-md-6">
+              <div class="modal-info-box h-100">
+                <h4><i class="bi bi-bullseye me-2"></i>Reto y Solución</h4>
+                <p id="modalChallenge" class="mb-0"></p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="modal-info-box h-100">
+                <h4><i class="bi bi-graph-up-arrow me-2"></i>Impacto Técnico</h4>
+                <p id="modalImpact" class="mb-0"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="sql-preview-box mb-4">
+            <div class="sql-preview-header">
+              <span><i class="bi bi-database-fill me-2"></i>Fragmento de Arquitectura / SQL Server</span>
+              <span class="sql-lang-tag">T-SQL</span>
+            </div>
+            <pre class="mb-0"><code id="modalSqlSnippet"></code></pre>
+          </div>
+
+          <div class="d-flex flex-wrap gap-2" id="modalTechTags"></div>
+        </div>
+        <div class="modal-footer border-top-custom">
+          <button type="button" class="btn btn-outline-custom btn-sm px-4" data-bs-dismiss="modal">Cerrar</button>
+          <a href="#contacto" class="btn btn-primary-custom btn-sm px-4" data-bs-dismiss="modal">Consultar sobre este
+            proyecto</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+
+  <!-- GSAP 3 + ScrollTrigger + ScrollToPlugin -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollToPlugin.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="js/main.js?v=9"></script>
+</body>
+
+</html>
